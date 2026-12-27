@@ -37,7 +37,7 @@ Verified with real tools: Antigravity 2, Codex CLI (v0.167.0, including live `Se
 injection with zero instruction files and zero MCP calls), Cursor (including live confirmation that
 Cursor's copies of Claude Code hooks are ignored), Claude Code (hooks fired cleanly; model reply awaits
 weekly quota reset 2026-11-24), and live `baglam ui` browser audit (2026-11-21; full details in
-[audit-2026-11-21.md](audit-2026-11-21.md)). The npm package installs and runs cleanly from the registry.
+[audit-2026-11-21.md](archive/audit-2026-11-21.md)). The npm package installs and runs cleanly from the registry.
 Not yet verified with the real tool: macOS desktop apps (friend's test), Linux desktop clipboard,
 Gemini CLI (account tier blocked), VS Code Copilot, and Windsurf live hooks.
 
@@ -64,7 +64,7 @@ cd site && npm run build   # Astro build + site checks (links, EN/TR parity, no 
 
 ## Next steps (in order)
 
-0. **1.0.0-rc.6 is published & live-audited** (2026-11-21, see [audit-2026-11-21.md](audit-2026-11-21.md)):
+0. **1.0.0-rc.6 is published & live-audited** (2026-11-21, see [audit-2026-11-21.md](archive/audit-2026-11-21.md)):
    automatic context injection via `SessionStart`/`sessionStart` and cross-agent prompt hooks, Linux
    clipboard hang fix, partial secret redaction + expanded secret patterns, `init` for Copilot/Windsurf +
    `--local` + `--name`, `doctor` full instruction scan + stale Node detection, panel hook health + full
@@ -100,3 +100,5 @@ entries without `BAGLAM_AGENT`.
 Plans and specs for each milestone are in `docs/superpowers/` (m1 foundation → m5 release,
 handoff + autonomous, auto-capture, site and panel). `CHANGELOG.md` lists every user-visible change.
 The original design and threat model is `docs/design.md`.
+Release-era snapshots: [2026-11-21 technical audit](archive/audit-2026-11-21.md) and
+[2026-11-20 status report (Türkçe)](archive/rapor-2026-11-20.tr.md).
